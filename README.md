@@ -8,5 +8,14 @@ https://raujimenez.github.io/SpeedType/
 A toy project to give my brother some ideas for his AP Computer Science class.
 
 # Getting Started
-`npm install`
-`npm start`
+Built with [Vite](https://vitejs.dev/) and React 18.
+
+```
+npm install
+npm start      # dev server at http://localhost:5173/SpeedType/
+npm run build  # production build into build/
+npm run deploy # build and publish build/ to gh-pages
+```
+
+Words come from `random-word-api.herokuapp.com`; if that request fails the game
+falls back to a bundled word list (`src/helpers/fallbackWords.js`).
